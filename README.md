@@ -31,6 +31,8 @@ A sample paper opens and compiles. Click the plot in the PDF and drag it to try 
 | `kdtex.html` | The page: its layout and style, and the two addresses that extra packages come from |
 | `kdtex.js` (31 MB) | Everything else: the editor, the LaTeX engine, common LaTeX packages, one font family, and the PDF viewer |
 
+`kdtex.js` is squeezed to make it smaller. The readable source code, and how to rebuild both files from it, is in [`src`](src). You do not need that folder to use KDTeX.
+
 A web page opened from a disk is not allowed to load other files next to it, apart from ordinary scripts. That is why everything is packed into one script.
 
 When you type or drag something:
@@ -121,4 +123,4 @@ Your documents never leave your computer, also when you use the online page. The
 - [PDF.js](https://mozilla.github.io/pdf.js/): the PDF viewer. Apache License 2.0
 - [CodeMirror](https://codemirror.net): the editor. MIT License
 
-The same notice is at the top of `kdtex.js`.
+The same notice is at the top of `kdtex.js`. KDTeX's own source code is in [`src`](src).

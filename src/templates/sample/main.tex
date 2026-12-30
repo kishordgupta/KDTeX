@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[tableposition=top]{caption}
+\usepackage{amsmath}
+
+\title{Cooling of a Cup of Coffee}
+\author{A sample paper}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+Everything on the right is live. Click the plot below and drag it somewhere else, or pull one of its corners to resize it. The source on the left is rewritten for you, and undo works as usual.
+
+A hot drink loses heat to the room at a rate roughly proportional to the temperature difference between the two. Newton described this in 1701, and it remains a good first model for a mug on a desk.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.6\textwidth]{figures/cooling.pdf}
+  \caption{Temperature of the coffee over one hour, with and without a lid.}
+  \label{fig:cooling}
+\end{figure}
+
+\section{Model}
+
+Let $T(t)$ be the temperature of the drink and $T_r$ that of the room. Then
+\begin{equation}
+  T(t) = T_r + (T_0 - T_r)\,e^{-kt},
+  \label{eq:newton}
+\end{equation}
+where $k$ depends on the mug, the lid and the air around it. Figure~\ref{fig:cooling} shows the model for two values of $k$.
+
+\section{Measurements}
+
+Table~\ref{tab:mugs} lists the fitted constants. Drag the edge of a column to change its width, or a corner to scale the whole table.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Fitted cooling constants for three mugs.}
+  \label{tab:mugs}
+  \begin{tabular}{lccl}
+    \toprule
+    Mug & Lid & $k$ (min$^{-1}$) & Notes \\
+    \midrule
+    Ceramic & no & 0.031 & Loses most heat from the open surface \\
+    Ceramic & yes & 0.018 & Same mug with a cork lid \\
+    Steel & yes & 0.006 & Vacuum walled \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+A lid matters more than the material of the mug. Covering the ceramic mug nearly halves the constant, because evaporation accounts for much of the early loss.
+
+\section{Conclusion}
+
+Put a lid on it. The steel mug keeps coffee drinkable for more than an hour, while the open ceramic mug falls below a pleasant temperature in about twenty minutes.
+
+\end{document}

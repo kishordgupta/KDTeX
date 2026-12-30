@@ -1,0 +1,32 @@
+\documentclass[11pt,twoside]{article}
+\usepackage{longtable,booktabs,array,caption}
+\usepackage[table]{xcolor}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\begin{document}
+Before.
+
+\rowcolors{2}{gray!20}{white}
+\begin{longtable}{lp{5cm}r}
+a & b & c \\ d & e & f \\ g & h\footnote{A note at the foot.} & i \\ j & k & l \\
+\end{longtable}
+\begin{tabular}{l|p{3cm}|r}
+\hline a & b & c \\ d & e & f \\ g & h & i \\ \hline
+\end{tabular}
+
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}[r]{*{3}{c}}
+a & b & c \\ d & e & f \\
+\endhead
+g & \multicolumn{2}{c}{wide} \\ j & k & l \\
+\end{longtable}}
+\rowcolors{2}{}{}
+
+\begin{longtable*}{L{3cm}r}
+\hline a & b \\ \hline
+\end{longtable*}
+
+\setlength\LTleft{0pt}\setlength\LTright{0pt}
+\begin{longtable}{@{\extracolsep{\fill}}lcr@{}}
+\toprule a & b & c \\ \bottomrule
+\end{longtable}
+\end{document}

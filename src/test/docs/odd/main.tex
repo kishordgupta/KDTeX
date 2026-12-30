@@ -1,0 +1,20 @@
+\documentclass{article}
+\usepackage{graphicx,tikz,wrapfig,adjustbox,colortbl,hyperref}
+\usepackage[absolute,overlay]{textpos}
+\begin{document}
+Start. {\color{red}Red \includegraphics[angle=30,width=2cm]{cooling} red.}
+
+\begin{wrapfigure}{r}{0.4\textwidth}
+\centering\includegraphics[width=\linewidth]{cooling}
+\end{wrapfigure}
+Wrapped text wrapped text wrapped text wrapped text wrapped text wrapped text wrapped text wrapped text.
+
+\begin{textblock*}{5cm}(12cm,20cm)\includegraphics[width=\linewidth]{cooling}\end{textblock*}
+
+\begin{tikzpicture}\draw (0,0) rectangle (2,1); \node at (1,.5) {\includegraphics[width=1cm]{cooling}};\end{tikzpicture}
+
+\begin{adjustbox}{max width=\textwidth}\begin{tabular}{|l|>{\columncolor{yellow}}c|}\hline a&b\\\hline\end{tabular}\end{adjustbox}
+
+\scalebox{0.5}{\begin{tabular}[t]{ll}a&b\end{tabular}} and $\left(\begin{tabular}{l}x\end{tabular}\right)$
+
+\begin{tabular}{l}\begin{tabular}{l}nested\end{tabular}\\ \cellcolor{red}x\end{tabular}\end{document}

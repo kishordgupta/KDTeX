@@ -1,0 +1,114 @@
+\documentclass[11pt]{article}
+\usepackage{longtable,booktabs}
+\begin{document}
+\section{Inventory}
+Some text before the table that ends right here.
+
+\begin{longtable}{lp{5cm}r}
+\caption{Parts in stock.}\label{tab:parts}\\
+\toprule
+Part & Description & Count \\
+\midrule
+\endfirsthead
+\toprule
+Part & Description (continued) & Count \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{Continued on the next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+P-001 & Screw, size 1 & 7 \\
+P-002 & Screw, size 2 & 14 \\
+P-003 & Screw, size 3 & 21 \\
+P-004 & A bracket for shelf number 4, which needs two lines & 28 \\
+P-005 & Screw, size 5 & 35 \\
+P-006 & Screw, size 6 & 42 \\
+P-007 & Screw, size 7 & 49 \\
+P-008 & A bracket for shelf number 8, which needs two lines & 6 \\
+P-009 & Screw, size 9 & 13 \\
+P-010 & Screw, size 10 & 20 \\
+P-011 & Screw, size 11 & 27 \\
+P-012 & A bracket for shelf number 12, which needs two lines & 34 \\
+P-013 & Screw, size 13 & 41 \\
+P-014 & Screw, size 14 & 48 \\
+P-015 & Screw, size 15 & 5 \\
+P-016 & A bracket for shelf number 16, which needs two lines & 12 \\
+P-017 & Screw, size 17 & 19 \\
+P-018 & Screw, size 18 & 26 \\
+P-019 & Screw, size 19 & 33 \\
+P-020 & A bracket for shelf number 20, which needs two lines & 40 \\
+P-021 & Screw, size 21 & 47 \\
+P-022 & Screw, size 22 & 4 \\
+P-023 & Screw, size 23 & 11 \\
+P-024 & A bracket for shelf number 24, which needs two lines & 18 \\
+P-025 & Screw, size 25 & 25 \\
+P-026 & Screw, size 26 & 32 \\
+P-027 & Screw, size 27 & 39 \\
+P-028 & A bracket for shelf number 28, which needs two lines & 46 \\
+P-029 & Screw, size 29 & 3 \\
+P-030 & Screw, size 30 & 10 \\
+P-031 & Screw, size 31 & 17 \\
+P-032 & A bracket for shelf number 32, which needs two lines & 24 \\
+P-033 & Screw, size 33 & 31 \\
+P-034 & Screw, size 34 & 38 \\
+P-035 & Screw, size 35 & 45 \\
+P-036 & A bracket for shelf number 36, which needs two lines & 2 \\
+P-037 & Screw, size 37 & 9 \\
+P-038 & Screw, size 38 & 16 \\
+P-039 & Screw, size 39 & 23 \\
+P-040 & A bracket for shelf number 40, which needs two lines & 30 \\
+P-041 & Screw, size 41 & 37 \\
+P-042 & Screw, size 42 & 44 \\
+P-043 & Screw, size 43 & 1 \\
+P-044 & A bracket for shelf number 44, which needs two lines & 8 \\
+P-045 & Screw, size 45 & 15 \\
+P-046 & Screw, size 46 & 22 \\
+P-047 & Screw, size 47 & 29 \\
+P-048 & A bracket for shelf number 48, which needs two lines & 36 \\
+P-049 & Screw, size 49 & 43 \\
+P-050 & Screw, size 50 & 0 \\
+P-051 & Screw, size 51 & 7 \\
+P-052 & A bracket for shelf number 52, which needs two lines & 14 \\
+P-053 & Screw, size 53 & 21 \\
+P-054 & Screw, size 54 & 28 \\
+P-055 & Screw, size 55 & 35 \\
+P-056 & A bracket for shelf number 56, which needs two lines & 42 \\
+P-057 & Screw, size 57 & 49 \\
+P-058 & Screw, size 58 & 6 \\
+P-059 & Screw, size 59 & 13 \\
+P-060 & A bracket for shelf number 60, which needs two lines & 20 \\
+P-061 & Screw, size 61 & 27 \\
+P-062 & Screw, size 62 & 34 \\
+P-063 & Screw, size 63 & 41 \\
+P-064 & A bracket for shelf number 64, which needs two lines & 48 \\
+P-065 & Screw, size 65 & 5 \\
+P-066 & Screw, size 66 & 12 \\
+P-067 & Screw, size 67 & 19 \\
+P-068 & A bracket for shelf number 68, which needs two lines & 26 \\
+P-069 & Screw, size 69 & 33 \\
+P-070 & Screw, size 70 & 40 \\
+P-071 & Screw, size 71 & 47 \\
+P-072 & A bracket for shelf number 72, which needs two lines & 4 \\
+P-073 & Screw, size 73 & 11 \\
+P-074 & Screw, size 74 & 18 \\
+P-075 & Screw, size 75 & 25 \\
+P-076 & A bracket for shelf number 76, which needs two lines & 32 \\
+P-077 & Screw, size 77 & 39 \\
+P-078 & Screw, size 78 & 46 \\
+P-079 & Screw, size 79 & 3 \\
+P-080 & A bracket for shelf number 80, which needs two lines & 10 \\
+\end{longtable}
+
+A paragraph between the two tables.
+
+{\small
+\begin{longtable}[l]{|c|*{2}{c|}}
+\hline a & b & c \\ \hline
+1 & 2 & 3 \\ \hline
+\end{longtable}
+}
+
+The last paragraph.
+\end{document}
