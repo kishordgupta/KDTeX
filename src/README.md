@@ -42,7 +42,7 @@ This makes both files in `dist/`. They can be copied anywhere, sent to another c
 - **Downloads come from** the two addresses at the end of `kdtex.html` (`browser/config.json` before building): the TeXlyre project's TeX Live files, and Siglum's service for packages missing there. Those sites can see which packages and fonts you fetch, never your documents. To depend on neither, host copies and change the addresses.
 - **If the package site is updated**, packages you already have keep working, and new ones ask for a rebuild: delete `browser/engine-pins.json`, then `npm run engine`, `npm run build:browser` and `npm test`.
 - **Does not have** Biber: `biblatex` needs `[backend=bibtex]`. Documents in Thai, Khmer, Lao or Burmese download another 14 MB.
-- **License:** the engine is AGPL-3.0. Anyone you give the files or offer the site to must be able to get the source. The engine's is linked in the notice at the top of `kdtex.js`, and KDTeX's own is this folder.
+- **License:** KDTeX and its LaTeX engine are both AGPL-3.0. Anyone you give the files or offer the site to must be able to get the source. The engine's is linked in the notice at the top of `kdtex.js`, and KDTeX's own is this folder.
 
 ## On the page
 

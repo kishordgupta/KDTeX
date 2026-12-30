@@ -123,4 +123,12 @@ Your documents never leave your computer, also when you use the online page. The
 - [PDF.js](https://mozilla.github.io/pdf.js/): the PDF viewer. Apache License 2.0
 - [CodeMirror](https://codemirror.net): the editor. MIT License
 
-The same notice is at the top of `kdtex.js`. KDTeX's own source code is in [`src`](src).
+The same notice is at the top of `kdtex.js`.
+
+## License
+
+Copyright (C) 2026 [kishordgupta](https://github.com/kishordgupta)
+
+KDTeX is free software under the [GNU Affero General Public License, version 3](LICENSE). You may use, change and share it. If you share a changed version, or let others use one over a network, you must offer them its source code under the same license. It comes with no warranty.
+
+KDTeX's own source code is in [`src`](src). The parts listed above keep their own licenses. The papers you write with KDTeX are yours, and this license does not apply to them.

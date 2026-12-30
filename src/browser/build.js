@@ -45,7 +45,7 @@ const packed = {
 
 const swap = (s, a, b) => { if (s.split(a).length !== 2) throw new Error(`index.html should have ${a} once`); return s.replace(a, () => b) }
 let html = await read(path.join(ROOT, 'web/index.html'))
-html = swap(html, '<!doctype html>', '<!doctype html>\n<!-- KDTeX. Source code: https://github.com/kishordgupta/KDTeX/tree/main/src -->')
+html = swap(html, '<!doctype html>', '<!doctype html>\n<!-- KDTeX, copyright (C) 2026 kishordgupta. GNU AGPL 3.0. Source code: https://github.com/kishordgupta/KDTeX/tree/main/src -->')
 html = swap(html, '<link rel="stylesheet" href="style.css">', `<style>${css.trim()}</style>`)
 html = swap(html, 'Compiling for the first time. This can take a minute while LaTeX packages download.', 'Loading KDTeX…')
 html = swap(html, '<script type="module" src="app.js"></script>', `<script>
@@ -64,6 +64,7 @@ await fs.copyFile(path.join(HERE, 'index.html'), path.join(DIST, 'index.html'))
 // In the project folder, the README, its pictures and the source go along, so dist/ is what the KDTeX repository holds.
 // The repository's own src/ has no pictures, and there this makes only the app.
 if (await fs.stat(path.join(HERE, 'media')).catch(() => null)) {
+  await fs.copyFile(path.join(ROOT, 'LICENSE'), path.join(DIST, 'LICENSE'))
   for (const f of ['README.md', 'media']) await fs.cp(path.join(HERE, f), path.join(DIST, f), { recursive: true })
   const skip = new Set(['README.md', 'media', 'engine'].map((f) => path.join(HERE, f)))
   const filter = (f) => !skip.has(f) && path.basename(f) !== '.DS_Store'
