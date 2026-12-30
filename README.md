@@ -12,7 +12,7 @@ There is no server, no account and nothing to install.
 
 ## Start
 
-To use it online, open [kishordgupta.github.io/KDTeX](https://kishordgupta.github.io/KDTeX/). The first visit downloads about 30 MB.
+To use it online, open [kishordgupta.github.io/KDTeX](https://kishordgupta.github.io/KDTeX/). The first visit downloads about 22 MB.
 
 To keep your own copy:
 
