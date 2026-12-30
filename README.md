@@ -1,6 +1,8 @@
 # KDTeX
 
-A LaTeX editor that runs entirely in your browser. Write on the left, see the PDF on the right, and drag or resize images and tables directly on the page. KDTeX rewrites the LaTeX source to match.
+A LaTeX editor that runs entirely in your browser. Write on the left and see the PDF on the right.
+
+**Unlike Overleaf, KDTeX lets you drag and drop tables and images, and resize them, right on the PDF page.** It rewrites the LaTeX source to match.
 
 There is no server, no account and nothing to install.
 
