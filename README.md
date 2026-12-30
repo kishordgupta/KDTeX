@@ -4,11 +4,17 @@ A LaTeX editor that runs entirely in your browser. Write on the left, see the PD
 
 There is no server, no account and nothing to install.
 
+**[Open KDTeX in your browser](https://kishordgupta.github.io/KDTeX/)**, or download it and use it without internet.
+
 ![A figure is resized and moved, a table column is widened, and the title is edited](media/kdtex.gif)
 
 [Watch it as a sharper video](media/kdtex.mp4) (25 seconds, no sound)
 
 ## Start
+
+To use it online, open [kishordgupta.github.io/KDTeX](https://kishordgupta.github.io/KDTeX/). The first visit downloads about 30 MB.
+
+To keep your own copy:
 
 1. Download both files, `kdtex.html` and `kdtex.js`. On GitHub: **Code → Download ZIP**, then unzip it.
 2. Keep the two files in the same folder.
@@ -47,9 +53,9 @@ Drag a corner. A label shows the new size while you drag.
 
 ### Move
 
-Drag the image or table itself. A blue line shows where it will go.
+Drag the image or table itself. A red line shows where it will go.
 
-![Dragging a figure down the page, with a blue line where it will be placed](media/move.png)
+![Dragging a figure down the page, with a red line where it will be placed](media/move.png)
 
 Let go, and the figure is there. Its block of LaTeX, marked on the left, moved too.
 
@@ -91,13 +97,14 @@ They come from two public sites, run by the [TeXlyre](https://github.com/TeXlyre
 
 - Projects are saved **inside the browser**, not in the folder with the two files.
 - Each browser keeps its own. A project made in Chrome does not show up in Safari.
+- The online page and a downloaded copy also keep separate projects. To move one across, download it as a .zip, unzip it, and import the folder.
 - **Clearing the browser's data deletes them.** Use **Download this project (.zip)** in the project menu, at the top left, to keep a backup.
 - **Import a folder…** in the same menu brings in an existing LaTeX project.
 - To update KDTeX, replace both files. Your projects stay.
 
 ## Privacy
 
-Your documents never leave your computer. The two package sites can see which packages and fonts are downloaded, and nothing else about your work.
+Your documents never leave your computer, also when you use the online page. The two package sites can see which packages and fonts are downloaded, and nothing else about your work.
 
 ## Limits
 
