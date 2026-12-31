@@ -6,7 +6,7 @@ A LaTeX editor that runs entirely in your browser. Write on the left and see the
 
 There is no server, no account and nothing to install.
 
-**[Open KDTeX in your browser](https://kishordgupta.github.io/KDTeX/)**, or download it and use it without internet.
+**[Open KDTeX in your browser](https://kishordgupta.github.io/KDTeX/)**. After the first visit it also works without internet, on a plane for example.
 
 ![A figure is resized and moved, a table column is widened, and the title is edited](media/kdtex.gif)
 
@@ -14,7 +14,7 @@ There is no server, no account and nothing to install.
 
 ## Start
 
-To use it online, open [kishordgupta.github.io/KDTeX](https://kishordgupta.github.io/KDTeX/). The first visit downloads about 22 MB.
+To use it online, open [kishordgupta.github.io/KDTeX](https://kishordgupta.github.io/KDTeX/). The first visit downloads about 22 MB and saves it in your browser. Once a message says that KDTeX is saved, the same address also opens without internet.
 
 To keep your own copy:
 
@@ -30,6 +30,7 @@ A sample paper opens and compiles. Click the plot in the PDF and drag it to try 
 | --- | --- |
 | `kdtex.html` | The page: its layout and style, and the two addresses that extra packages come from |
 | `kdtex.js` (31 MB) | Everything else: the editor, the LaTeX engine, common LaTeX packages, one font family, and the PDF viewer |
+| `index.html`, `sw.js` | Used only by the online page: the first forwards to `kdtex.html`, the second saves KDTeX in the browser |
 
 `kdtex.js` is squeezed to make it smaller. The readable source code, and how to rebuild both files from it, is in [`src`](src). You do not need that folder to use KDTeX.
 
@@ -95,6 +96,8 @@ Common packages are built in and work without internet. When a document uses ano
 \setmainfont{TeX Gyre Termes} % needs \usepackage{fontspec}
 ```
 
+Before you go somewhere without internet, open your paper once, so that everything it uses is saved.
+
 They come from two public sites, run by the [TeXlyre](https://github.com/TeXlyre/texlyre-busytex) and Siglum projects. To use copies of your own, change the two addresses near the end of `kdtex.html`.
 
 ## Your projects
@@ -104,7 +107,8 @@ They come from two public sites, run by the [TeXlyre](https://github.com/TeXlyre
 - The online page and a downloaded copy also keep separate projects. To move one across, download it as a .zip, unzip it, and import the folder.
 - **Clearing the browser's data deletes them.** Use **Download this project (.zip)** in the project menu, at the top left, to keep a backup.
 - **Import a folder…** in the same menu brings in an existing LaTeX project.
-- To update KDTeX, replace both files. Your projects stay.
+- **Safari can delete them too**, together with the saved copy of the online page, after seven days of using Safari without opening KDTeX.
+- To update a downloaded copy, replace both files. The online page updates itself: it fetches a new version in the background and uses it the next time you open it. Your projects stay.
 
 ## Privacy
 
@@ -114,7 +118,7 @@ Your documents never leave your computer, also when you use the online page. The
 
 - Biber is not included. With `biblatex`, use `\usepackage[backend=bibtex]{biblatex}`. BibTeX works as usual.
 - Documents in Thai, Khmer, Lao or Burmese download another 14 MB the first time.
-- Tested in Chrome, and more briefly in Safari's engine on a Mac. Not tested in Firefox.
+- Tested in Chrome, and more briefly in Safari's engine on a Mac. Not tested in Firefox. Opening the online page without internet is tested in Chrome only.
 
 ## What it is built with
 

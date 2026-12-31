@@ -88,7 +88,7 @@
   </defs>
 </svg>
 <script>
-if (location.protocol !== 'file:') document.getElementById('empty').textContent = 'Downloading KDTeX, about 22 MB the first time…'
+if (location.protocol !== 'file:' && !navigator.serviceWorker?.controller) document.getElementById('empty').textContent = 'Downloading KDTeX, about 22 MB the first time…'
 // Where LaTeX packages and fonts that are not built in come from. Change these to use copies of your own.
 window.KDTEX_PACKAGES = {
   "packages": "https://texlyre.github.io/texlyre-busytex/core/busytex/texlive-extra.data",

@@ -2,6 +2,7 @@
 import { transact, inProject } from './db.js'
 import { packed, startWorker, decode } from './files.js'
 import { zip } from './zip.js'
+import './offline.js'
 import { h, toast } from '../web/ui.js'
 import { projectName, fileName, mainOf, byName, PROJECT_RULE, FILE_RULE, NO_MAIN } from '../lib/names.js'
 

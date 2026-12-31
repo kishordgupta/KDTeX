@@ -72,4 +72,5 @@ Projects of the server version are plain folders in `projects/`. Deleted things 
 - `lib/build.js` runs Tectonic
 - `web/` is the interface, `server.js` serves it
 - `browser/` is what replaces the server and Tectonic in the browser-only version; `browser/core-files.txt` lists what is in the first download
+- `browser/sw.js` and `browser/offline.js` save the online page in the browser, so it opens without internet; a downloaded copy does not use them
 - `npm test` runs the tests, including real compiles that check position tracking never changes the PDF, and that the browser engine puts everything where Tectonic does (needs a connection)
